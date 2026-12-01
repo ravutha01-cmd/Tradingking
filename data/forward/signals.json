@@ -244,6 +244,22 @@
    "r": 0.421
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791811800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-12T13:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4173.85,
+   "stop": 4197.48,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-12T14:30:00.000Z",
+   "exit": 4166.29,
+   "why": "signal",
+   "r": 0.303
+  },
+  {
    "key": "240-ema-eyJmYXN0IjoxMCwic2xvdyI6-1791824400000--1",
    "rule_key": "240-ema-eyJmYXN0IjoxMCwic2xvdyI6",
    "rule": "4H EMA crossover trend",
@@ -258,6 +274,22 @@
    "exit": 4197.06,
    "why": "signal",
    "r": -0.646
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791826200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-12T17:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4168.5,
+   "stop": 4190.1,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-12T19:00:00.000Z",
+   "exit": 4169.93,
+   "why": "signal",
+   "r": -0.085
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791828000000--1",
@@ -292,6 +324,38 @@
    "r": 0.089
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791837000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-12T20:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4172.57,
+   "stop": 4190.49,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-12T22:00:00.000Z",
+   "exit": 4171.06,
+   "why": "signal",
+   "r": 0.062
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791858600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-13T02:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4172.28,
+   "stop": 4194.86,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T04:00:00.000Z",
+   "exit": 4194.86,
+   "why": "stop",
+   "r": -1.018
+  },
+  {
    "key": "15-orb-eyJzdG9wIjoibWlkIiwidHAi-1791872100000-1",
    "rule_key": "15-orb-eyJzdG9wIjoibWlkIiwidHAi",
    "rule": "15m Asia range breakout",
@@ -306,6 +370,22 @@
    "exit": 4171.92,
    "why": "stop",
    "r": -1.019
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791873000000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-10-13T06:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4189.13,
+   "stop": 4166.82,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T07:00:00.000Z",
+   "exit": 4194.11,
+   "why": "signal",
+   "r": 0.205
   },
   {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1791873900000-1",
@@ -340,6 +420,22 @@
    "r": -1.018
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791878400000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-10-13T08:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4189.82,
+   "stop": 4167.31,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T08:30:00.000Z",
+   "exit": 4197.01,
+   "why": "signal",
+   "r": 0.302
+  },
+  {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1791883800000-1",
    "rule_key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "15m Trend pullback (RSI)",
@@ -356,6 +452,22 @@
    "r": 0.385
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791883800000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-10-13T09:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4185.72,
+   "stop": 4162.47,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T10:00:00.000Z",
+   "exit": 4189.22,
+   "why": "signal",
+   "r": 0.133
+  },
+  {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1791888300000-1",
    "rule_key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "15m Trend pullback (RSI)",
@@ -370,6 +482,54 @@
    "exit": 4186.15,
    "why": "signal",
    "r": 0.407
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791889200000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-10-13T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4184.09,
+   "stop": 4162.03,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T11:30:00.000Z",
+   "exit": 4186.44,
+   "why": "signal",
+   "r": 0.088
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791896400000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-10-13T13:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4182.65,
+   "stop": 4160.32,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T13:30:00.000Z",
+   "exit": 4190.32,
+   "why": "signal",
+   "r": 0.326
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791918000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-13T19:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4166.62,
+   "stop": 4192,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T20:30:00.000Z",
+   "exit": 4162.99,
+   "why": "signal",
+   "r": 0.127
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791921600000--1",
@@ -404,6 +564,54 @@
    "r": 0.367
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791928800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-13T22:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4166.84,
+   "stop": 4186.97,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-13T22:30:00.000Z",
+   "exit": 4164.7,
+   "why": "signal",
+   "r": 0.086
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791937800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-14T00:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4164.69,
+   "stop": 4182.46,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-14T01:00:00.000Z",
+   "exit": 4159.35,
+   "why": "signal",
+   "r": 0.278
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791941400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-14T01:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4168.54,
+   "stop": 4188.11,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-14T02:00:00.000Z",
+   "exit": 4159.51,
+   "why": "signal",
+   "r": 0.441
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791946800000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -418,6 +626,22 @@
    "exit": 4154.27,
    "why": "signal",
    "r": 0.543
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791946800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-14T03:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4170.54,
+   "stop": 4193.28,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-14T04:00:00.000Z",
+   "exit": 4165.99,
+   "why": "signal",
+   "r": 0.182
   },
   {
    "key": "15-orb-eyJzdG9wIjoibWlkIiwidHAi-1791959400000--1",
@@ -580,6 +804,22 @@
    "r": 2.068
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791981000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-14T12:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4156.38,
+   "stop": 4178.59,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-14T13:00:00.000Z",
+   "exit": 4110.05,
+   "why": "signal",
+   "r": 2.068
+  },
+  {
    "key": "240-donchian-eyJuIjoyMCwibSI6MTAsImF0-1791982800000--1",
    "rule_key": "240-donchian-eyJuIjoyMCwibSI6MTAsImF0",
    "rule": "4H Donchian breakout",
@@ -594,6 +834,38 @@
    "exit": 4174.04,
    "why": "signal",
    "r": -0.871
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1791999000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-14T17:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4099.98,
+   "stop": 4133.35,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-14T18:00:00.000Z",
+   "exit": 4095.62,
+   "why": "signal",
+   "r": 0.119
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792002600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-14T18:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4106.58,
+   "stop": 4140.35,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-14T21:30:00.000Z",
+   "exit": 4113.35,
+   "why": "signal",
+   "r": -0.212
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792004400000--1",
@@ -626,6 +898,38 @@
    "exit": 4112.81,
    "why": "signal",
    "r": -0.01
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792017000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-14T22:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4118.35,
+   "stop": 4144.62,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-14T23:30:00.000Z",
+   "exit": 4112.81,
+   "why": "signal",
+   "r": 0.196
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792022400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-15T00:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4123,
+   "stop": 4149.03,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-15T00:00:00.000Z",
+   "exit": 4149.03,
+   "why": "stop",
+   "r": -1.015
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792026000000--1",
@@ -868,6 +1172,54 @@
    "r": -0.213
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792432800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-19T18:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4146.48,
+   "stop": 4167.97,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-19T19:30:00.000Z",
+   "exit": 4143.46,
+   "why": "signal",
+   "r": 0.122
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792445400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-19T21:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4143.77,
+   "stop": 4160.11,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-19T22:30:00.000Z",
+   "exit": 4142.66,
+   "why": "signal",
+   "r": 0.043
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792463400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-20T02:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4141.17,
+   "stop": 4161.27,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-20T05:00:00.000Z",
+   "exit": 4143.82,
+   "why": "signal",
+   "r": -0.152
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792465200000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -980,6 +1332,22 @@
    "r": -1.025
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792494000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-20T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4124.85,
+   "stop": 4146.4,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-20T12:30:00.000Z",
+   "exit": 4120.54,
+   "why": "signal",
+   "r": 0.181
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1792497600000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
@@ -994,6 +1362,22 @@
    "exit": 4120.54,
    "why": "signal",
    "r": 0.336
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792503000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-20T13:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4127.27,
+   "stop": 4151.41,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-20T14:00:00.000Z",
+   "exit": 4151.41,
+   "why": "stop",
+   "r": -1.017
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792504800000--1",
@@ -1060,6 +1444,22 @@
    "r": 0.106
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792530000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-20T21:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4131.17,
+   "stop": 4157.52,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-20T23:00:00.000Z",
+   "exit": 4126.66,
+   "why": "signal",
+   "r": 0.156
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1792531800000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
@@ -1074,6 +1474,38 @@
    "exit": 4126.66,
    "why": "signal",
    "r": 0.222
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792548000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-21T02:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4126.58,
+   "stop": 4148.97,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-21T02:30:00.000Z",
+   "exit": 4124.11,
+   "why": "signal",
+   "r": 0.092
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792553400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-21T03:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4129.65,
+   "stop": 4150.75,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-21T04:00:00.000Z",
+   "exit": 4125.15,
+   "why": "signal",
+   "r": 0.194
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792569600000--1",
@@ -1172,6 +1604,22 @@
    "r": 0.487
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792652400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-22T07:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4102.75,
+   "stop": 4129.42,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-22T08:00:00.000Z",
+   "exit": 4096.96,
+   "why": "signal",
+   "r": 0.202
+  },
+  {
    "key": "30-orb-eyJzdG9wIjoibWlkIiwidHAi-1792656000000--1",
    "rule_key": "30-orb-eyJzdG9wIjoibWlkIiwidHAi",
    "rule": "30m Asia range breakout",
@@ -1202,6 +1650,22 @@
    "exit": 4035.72,
    "why": "target",
    "r": 3.671
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792665000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-22T10:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4100.36,
+   "stop": 4126.05,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-22T11:00:00.000Z",
+   "exit": 4090.58,
+   "why": "signal",
+   "r": 0.365
   },
   {
    "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1792668600000--1",
@@ -1252,6 +1716,22 @@
    "r": 1.916
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792674000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-22T13:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4096.17,
+   "stop": 4128.17,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-22T13:30:00.000Z",
+   "exit": 4086.5,
+   "why": "signal",
+   "r": 0.29
+  },
+  {
    "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1792678500000--1",
    "rule_key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0",
    "rule": "15m Donchian breakout",
@@ -1284,6 +1764,22 @@
    "r": 1.001
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792717200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-23T01:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4043.46,
+   "stop": 4067.53,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-23T01:30:00.000Z",
+   "exit": 4026.81,
+   "why": "signal",
+   "r": 0.675
+  },
+  {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1792719000000--1",
    "rule_key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0",
    "rule": "30m Donchian breakout",
@@ -1298,6 +1794,22 @@
    "exit": 4024.67,
    "why": "signal",
    "r": 0.067
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792735200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-23T06:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4036.55,
+   "stop": 4068.74,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-23T06:30:00.000Z",
+   "exit": 4029.56,
+   "why": "signal",
+   "r": 0.205
   },
   {
    "key": "15-orb-eyJzdG9wIjoibWlkIiwidHAi-1792742400000--1",
@@ -1332,6 +1844,38 @@
    "r": 0
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792746000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-23T09:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4037.37,
+   "stop": 4066.49,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-23T11:00:00.000Z",
+   "exit": 4038.16,
+   "why": "signal",
+   "r": -0.041
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792756800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-23T12:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4039.3,
+   "stop": 4064.07,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-23T13:00:00.000Z",
+   "exit": 4039.39,
+   "why": "signal",
+   "r": -0.02
+  },
+  {
    "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1792765800000--1",
    "rule_key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0",
    "rule": "15m Donchian breakout",
@@ -1364,6 +1908,22 @@
    "r": -0.564
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792963800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-25T21:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4013.07,
+   "stop": 4037.78,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-25T22:30:00.000Z",
+   "exit": 4011.29,
+   "why": "signal",
+   "r": 0.056
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792969200000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -1378,6 +1938,22 @@
    "exit": 3999.5,
    "why": "signal",
    "r": 0.397
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792969200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-25T23:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4014.22,
+   "stop": 4037.23,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-25T23:30:00.000Z",
+   "exit": 4012.21,
+   "why": "signal",
+   "r": 0.07
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792983600000--1",
@@ -1410,6 +1986,22 @@
    "exit": 4015.14,
    "why": "signal",
    "r": -0.157
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1792983600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-26T03:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4011.2,
+   "stop": 4038.86,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-26T06:00:00.000Z",
+   "exit": 4023.89,
+   "why": "signal",
+   "r": -0.473
   },
   {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1793011500000-1",
@@ -1524,6 +2116,22 @@
    "r": 0.809
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793095200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-27T10:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4014.26,
+   "stop": 4036.26,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-27T10:30:00.000Z",
+   "exit": 4006.36,
+   "why": "signal",
+   "r": 0.341
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793098800000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -1538,6 +2146,22 @@
    "exit": 4054.23,
    "why": "stop",
    "r": -1.011
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793098800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-27T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4018.64,
+   "stop": 4044.93,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-27T14:00:00.000Z",
+   "exit": 4044.93,
+   "why": "stop",
+   "r": -1.015
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793113200000--1",
@@ -1620,6 +2244,22 @@
    "r": -1.086
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793172600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-28T07:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4044.3,
+   "stop": 4059.77,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-28T08:30:00.000Z",
+   "exit": 4059.77,
+   "why": "stop",
+   "r": -1.026
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793174400000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -1682,6 +2322,22 @@
    "exit": 4055.53,
    "why": "signal",
    "r": 0.481
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793251800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-29T05:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4044.36,
+   "stop": 4073.55,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-29T06:00:00.000Z",
+   "exit": 4029,
+   "why": "signal",
+   "r": 0.513
   },
   {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1793253600000--1",
@@ -1780,6 +2436,22 @@
    "r": 0.463
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793271600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-29T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4035.69,
+   "stop": 4062.86,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-29T12:00:00.000Z",
+   "exit": 4025.57,
+   "why": "signal",
+   "r": 0.358
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1793273400000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
@@ -1794,6 +2466,38 @@
    "exit": 4025.57,
    "why": "signal",
    "r": 0.398
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793284200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-29T14:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4033.94,
+   "stop": 4065.05,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-29T15:00:00.000Z",
+   "exit": 4030.78,
+   "why": "signal",
+   "r": 0.089
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793302200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-29T19:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4022.37,
+   "stop": 4048.43,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-29T21:00:00.000Z",
+   "exit": 4023.22,
+   "why": "signal",
+   "r": -0.048
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793304000000--1",
@@ -1844,12 +2548,44 @@
    "r": 0.304
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793314800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-29T23:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4027.08,
+   "stop": 4055.17,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-29T23:30:00.000Z",
+   "exit": 4022.9,
+   "why": "signal",
+   "r": 0.135
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1793338200000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
    "side": "SELL",
    "entryTime": "2026-10-30T05:30:00.000Z",
    "firstSeen": "2026-10-30T09:53:19.639Z",
+   "entry": 4015.91,
+   "stop": 4042.92,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-30T06:00:00.000Z",
+   "exit": 4001.54,
+   "why": "signal",
+   "r": 0.517
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793338200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-30T05:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
    "entry": 4015.91,
    "stop": 4042.92,
    "target": null,
@@ -1940,6 +2676,22 @@
    "r": 1.084
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793350800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-30T09:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4003.02,
+   "stop": 4035.12,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-30T09:30:00.000Z",
+   "exit": 3996,
+   "why": "signal",
+   "r": 0.206
+  },
+  {
    "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1793361600000--1",
    "rule_key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0",
    "rule": "15m Donchian breakout",
@@ -1972,12 +2724,44 @@
    "r": -0.492
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793390400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-10-30T20:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3901.87,
+   "stop": 3938.78,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-10-30T20:30:00.000Z",
+   "exit": 3898.34,
+   "why": "signal",
+   "r": 0.085
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1793575800000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
    "side": "SELL",
    "entryTime": "2026-11-01T23:30:00.000Z",
    "firstSeen": "2026-11-02T01:46:21.829Z",
+   "entry": 3911.3,
+   "stop": 3944.73,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-02T03:00:00.000Z",
+   "exit": 3908.2,
+   "why": "signal",
+   "r": 0.081
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793575800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-01T23:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
    "entry": 3911.3,
    "stop": 3944.73,
    "target": null,
@@ -2004,6 +2788,22 @@
    "r": 0.001
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793597400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-02T05:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3921.27,
+   "stop": 3951.75,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-02T07:00:00.000Z",
+   "exit": 3920.27,
+   "why": "signal",
+   "r": 0.02
+  },
+  {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1793619000000--1",
    "rule_key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "15m Trend pullback (RSI)",
@@ -2018,6 +2818,38 @@
    "exit": 3912.74,
    "why": "signal",
    "r": 0.282
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793619000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-02T11:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3915.19,
+   "stop": 3939.94,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-02T13:00:00.000Z",
+   "exit": 3912.74,
+   "why": "signal",
+   "r": 0.083
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793626200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-02T13:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3920,
+   "stop": 3942.62,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-02T13:30:00.000Z",
+   "exit": 3942.62,
+   "why": "stop",
+   "r": -1.018
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793628000000--1",
@@ -2148,6 +2980,22 @@
    "r": -1.048
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793709000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-03T12:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3923.64,
+   "stop": 3948.89,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-03T13:00:00.000Z",
+   "exit": 3948.89,
+   "why": "stop",
+   "r": -1.016
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793710800000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2178,6 +3026,22 @@
    "exit": 3939.33,
    "why": "signal",
    "r": -0.22
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793741400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-03T21:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3933.06,
+   "stop": 3957.65,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-04T00:30:00.000Z",
+   "exit": 3941.09,
+   "why": "signal",
+   "r": -0.343
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793746800000--1",
@@ -2244,6 +3108,38 @@
    "r": -0.166
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793856600000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-05T05:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4117.1,
+   "stop": 4078.96,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-05T06:30:00.000Z",
+   "exit": 4121.81,
+   "why": "signal",
+   "r": 0.113
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793874600000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-05T10:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4116.88,
+   "stop": 4084.42,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-05T11:00:00.000Z",
+   "exit": 4123.88,
+   "why": "signal",
+   "r": 0.203
+  },
+  {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1793881800000-1",
    "rule_key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "15m Trend pullback (RSI)",
@@ -2258,6 +3154,54 @@
    "exit": 4106.67,
    "why": "stop",
    "r": -1.043
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793881800000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-05T12:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4115.95,
+   "stop": 4085.41,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-05T14:00:00.000Z",
+   "exit": 4117.85,
+   "why": "signal",
+   "r": 0.049
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793890800000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-05T15:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4104.2,
+   "stop": 4066.23,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-05T15:30:00.000Z",
+   "exit": 4066.23,
+   "why": "stop",
+   "r": -1.011
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793912400000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-05T21:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4094.93,
+   "stop": 4052.59,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-05T23:30:00.000Z",
+   "exit": 4092.19,
+   "why": "signal",
+   "r": -0.074
   },
   {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1793952000000--1",
@@ -2324,6 +3268,22 @@
    "r": -0.554
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794205800000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-09T06:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4103.8,
+   "stop": 4068.96,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-09T09:00:00.000Z",
+   "exit": 4087.75,
+   "why": "signal",
+   "r": -0.472
+  },
+  {
    "key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1794208500000-1",
    "rule_key": "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "15m Trend pullback (RSI)",
@@ -2340,6 +3300,38 @@
    "r": -1.038
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794236400000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-09T15:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4110.27,
+   "stop": 4080.8,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-09T16:00:00.000Z",
+   "exit": 4110.12,
+   "why": "signal",
+   "r": -0.019
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794241800000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-09T16:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4103,
+   "stop": 4073.31,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-09T18:30:00.000Z",
+   "exit": 4096.09,
+   "why": "signal",
+   "r": -0.246
+  },
+  {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1794256200000-1",
    "rule_key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0",
    "rule": "30m Donchian breakout",
@@ -2354,6 +3346,38 @@
    "exit": 4098.96,
    "why": "stop",
    "r": -1.013
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794270600000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-10T00:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4114.88,
+   "stop": 4085.56,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-10T01:30:00.000Z",
+   "exit": 4126.7,
+   "why": "signal",
+   "r": 0.389
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794295800000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-11-10T07:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 4106.85,
+   "stop": 4079.69,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-10T08:30:00.000Z",
+   "exit": 4108.05,
+   "why": "signal",
+   "r": 0.029
   },
   {
    "key": "60-donchian-eyJuIjoyMCwibSI6MTAsImF0-1794319200000--1",
@@ -2548,6 +3572,22 @@
    "r": 0.488
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794436200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-11T22:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3987.36,
+   "stop": 4006.6,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-11T23:00:00.000Z",
+   "exit": 3983.45,
+   "why": "signal",
+   "r": 0.182
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794445200000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2562,6 +3602,22 @@
    "exit": 3975.95,
    "why": "signal",
    "r": 0.41
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794445200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-12T01:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3990.83,
+   "stop": 4013.88,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-12T02:00:00.000Z",
+   "exit": 3981.46,
+   "why": "signal",
+   "r": 0.389
   },
   {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1794466800000--1",
@@ -2644,6 +3700,38 @@
    "r": 0.462
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794481200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-12T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3948.79,
+   "stop": 3978.61,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-12T11:30:00.000Z",
+   "exit": 3942.72,
+   "why": "signal",
+   "r": 0.19
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794508200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-12T18:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3882.24,
+   "stop": 3923.66,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-12T19:30:00.000Z",
+   "exit": 3880.43,
+   "why": "signal",
+   "r": 0.034
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794513600000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2660,6 +3748,38 @@
    "r": 0.189
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794513600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-12T20:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3885.46,
+   "stop": 3923.31,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-12T21:00:00.000Z",
+   "exit": 3875.26,
+   "why": "signal",
+   "r": 0.259
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794524400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-12T23:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3880.77,
+   "stop": 3909.34,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-12T23:30:00.000Z",
+   "exit": 3877.39,
+   "why": "signal",
+   "r": 0.104
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794528000000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2674,6 +3794,22 @@
    "exit": 3896.52,
    "why": "signal",
    "r": -0.318
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794528000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-13T00:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3882.67,
+   "stop": 3910.47,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-13T01:00:00.000Z",
+   "exit": 3910.47,
+   "why": "stop",
+   "r": -1.014
   },
   {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1794531600000--1",
@@ -2698,6 +3834,22 @@
    "side": "SELL",
    "entryTime": "2026-11-13T01:30:00.000Z",
    "firstSeen": "2026-11-13T07:13:39.545Z",
+   "entry": 3910.21,
+   "stop": 3942.05,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-13T04:30:00.000Z",
+   "exit": 3903.73,
+   "why": "signal",
+   "r": 0.191
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794533400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-13T01:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
    "entry": 3910.21,
    "stop": 3942.05,
    "target": null,
@@ -2788,6 +3940,38 @@
    "r": 0.431
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794582000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-13T15:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3886.2,
+   "stop": 3918.82,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-13T15:30:00.000Z",
+   "exit": 3870.41,
+   "why": "signal",
+   "r": 0.472
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794592800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-13T18:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3880.21,
+   "stop": 3912.88,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-13T19:00:00.000Z",
+   "exit": 3877.03,
+   "why": "signal",
+   "r": 0.085
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794780000000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2802,6 +3986,22 @@
    "exit": 3852.18,
    "why": "signal",
    "r": -0.115
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794780000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-15T22:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3843.4,
+   "stop": 3907.71,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-15T22:30:00.000Z",
+   "exit": 3847.35,
+   "why": "signal",
+   "r": -0.068
   },
   {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1794781800000--1",
@@ -2884,6 +4084,38 @@
    "r": 0.314
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794819600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-16T09:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3850.32,
+   "stop": 3891.31,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-16T09:30:00.000Z",
+   "exit": 3845.77,
+   "why": "signal",
+   "r": 0.101
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794825000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-16T10:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3847.98,
+   "stop": 3887.09,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-16T13:00:00.000Z",
+   "exit": 3858.26,
+   "why": "signal",
+   "r": -0.273
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794826800000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2916,6 +4148,54 @@
    "r": 0.057
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794850200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-16T17:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3856.46,
+   "stop": 3889.07,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-16T18:00:00.000Z",
+   "exit": 3845.75,
+   "why": "signal",
+   "r": 0.316
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794857400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-16T19:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3855.27,
+   "stop": 3888.67,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-16T20:30:00.000Z",
+   "exit": 3848.71,
+   "why": "signal",
+   "r": 0.184
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794868200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-16T22:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3849.48,
+   "stop": 3877.14,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-16T23:30:00.000Z",
+   "exit": 3845.33,
+   "why": "signal",
+   "r": 0.136
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794873600000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2930,6 +4210,38 @@
    "exit": 3841.17,
    "why": "signal",
    "r": 0.216
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794873600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-17T00:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3851.07,
+   "stop": 3877.31,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-17T00:30:00.000Z",
+   "exit": 3844.78,
+   "why": "signal",
+   "r": 0.224
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794880800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-17T02:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3854.02,
+   "stop": 3885.33,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-17T04:00:00.000Z",
+   "exit": 3858.84,
+   "why": "signal",
+   "r": -0.167
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794884400000--1",
@@ -2964,6 +4276,22 @@
    "r": 0.389
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794951000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-17T21:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3846.14,
+   "stop": 3873.28,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-17T22:00:00.000Z",
+   "exit": 3842.39,
+   "why": "signal",
+   "r": 0.123
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794956400000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -2978,6 +4306,22 @@
    "exit": 3808.79,
    "why": "signal",
    "r": 0.947
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794956400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-17T23:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3847.76,
+   "stop": 3871.9,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-18T00:00:00.000Z",
+   "exit": 3841.07,
+   "why": "signal",
+   "r": 0.261
   },
   {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1794961800000--1",
@@ -3076,6 +4420,54 @@
    "r": 0.328
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1794994200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-18T09:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3773.27,
+   "stop": 3805,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-18T10:30:00.000Z",
+   "exit": 3764.74,
+   "why": "signal",
+   "r": 0.256
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795010400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-18T14:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3777.46,
+   "stop": 3816.82,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-18T15:00:00.000Z",
+   "exit": 3763.22,
+   "why": "signal",
+   "r": 0.352
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795041000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-18T22:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3723.71,
+   "stop": 3754.19,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-18T23:00:00.000Z",
+   "exit": 3721.75,
+   "why": "signal",
+   "r": 0.051
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1795044600000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
@@ -3090,6 +4482,22 @@
    "exit": 3706.16,
    "why": "signal",
    "r": 0.934
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795044600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-18T23:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3735.85,
+   "stop": 3767.19,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-19T01:30:00.000Z",
+   "exit": 3739.12,
+   "why": "signal",
+   "r": -0.117
   },
   {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795046400000--1",
@@ -3124,6 +4532,22 @@
    "r": 3.048
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795066200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-19T05:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3728.6,
+   "stop": 3767.26,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-19T07:00:00.000Z",
+   "exit": 3728,
+   "why": "signal",
+   "r": 0.005
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795068000000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -3154,6 +4578,22 @@
    "exit": 3727.98,
    "why": "signal",
    "r": 0.16
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795086000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-19T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3729.74,
+   "stop": 3761.97,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-19T11:30:00.000Z",
+   "exit": 3723.8,
+   "why": "signal",
+   "r": 0.172
   },
   {
    "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1795102200000--1",
@@ -3204,6 +4644,22 @@
    "r": 0.779
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795156200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-20T06:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3552.42,
+   "stop": 3621.04,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-20T07:30:00.000Z",
+   "exit": 3549.88,
+   "why": "signal",
+   "r": 0.031
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795158000000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -3220,6 +4676,22 @@
    "r": 0.136
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795161600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-20T08:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3560.66,
+   "stop": 3627.48,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-20T09:30:00.000Z",
+   "exit": 3567.7,
+   "why": "signal",
+   "r": -0.111
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1795163400000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
@@ -3234,6 +4706,38 @@
    "exit": 3562.74,
    "why": "signal",
    "r": 0.318
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795172400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-20T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3583.28,
+   "stop": 3641.64,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-20T12:00:00.000Z",
+   "exit": 3571.65,
+   "why": "signal",
+   "r": 0.192
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795186800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-20T15:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3576.11,
+   "stop": 3630.92,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-20T15:30:00.000Z",
+   "exit": 3533,
+   "why": "signal",
+   "r": 0.779
   },
   {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1795199400000--1",
@@ -3266,6 +4770,22 @@
    "exit": 3618.56,
    "why": "stop",
    "r": -1.006
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795384800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-22T22:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3547.56,
+   "stop": 3599.8,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-23T01:00:00.000Z",
+   "exit": 3599.8,
+   "why": "stop",
+   "r": -1.008
   },
   {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1795386600000--1",
@@ -3476,6 +4996,22 @@
    "r": 0.384
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795557600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-24T22:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3552.21,
+   "stop": 3586.07,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-25T00:00:00.000Z",
+   "exit": 3547.61,
+   "why": "signal",
+   "r": 0.124
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1795559400000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi",
    "rule": "30m Trend pullback (RSI)",
@@ -3490,6 +5026,22 @@
    "exit": 3547.61,
    "why": "signal",
    "r": 0.213
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795573800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-25T02:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3559.58,
+   "stop": 3597.8,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-25T03:00:00.000Z",
+   "exit": 3545.22,
+   "why": "signal",
+   "r": 0.365
   },
   {
    "key": "15-orb-eyJzdG9wIjoibWlkIiwidHAi-1795590900000--1",
@@ -3540,6 +5092,22 @@
    "r": 0.528
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795595400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-25T08:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3527.8,
+   "stop": 3565.42,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-25T09:30:00.000Z",
+   "exit": 3520.78,
+   "why": "signal",
+   "r": 0.176
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795597200000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -3572,6 +5140,22 @@
    "r": 0.253
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795604400000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-25T11:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3527.92,
+   "stop": 3561.57,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-25T11:30:00.000Z",
+   "exit": 3514.44,
+   "why": "signal",
+   "r": 0.389
+  },
+  {
    "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1795607100000--1",
    "rule_key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0",
    "rule": "15m Donchian breakout",
@@ -3586,6 +5170,22 @@
    "exit": 3529.26,
    "why": "stop",
    "r": -1.017
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795626000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-25T17:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3466.51,
+   "stop": 3527.38,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-25T18:00:00.000Z",
+   "exit": 3527.38,
+   "why": "stop",
+   "r": -1.007
   },
   {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoxMCwi-1795627800000--1",
@@ -3780,6 +5380,22 @@
    "r": 0.009
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1796077800000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-11-30T22:30:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3623.91,
+   "stop": 3655.88,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-12-01T00:00:00.000Z",
+   "exit": 3614.88,
+   "why": "signal",
+   "r": 0.27
+  },
+  {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1796088600000--1",
    "rule_key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0",
    "rule": "30m Donchian breakout",
@@ -3796,6 +5412,22 @@
    "r": -1.011
   },
   {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1796094000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-12-01T03:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3608.64,
+   "stop": 3649.55,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-12-01T06:00:00.000Z",
+   "exit": 3627.91,
+   "why": "signal",
+   "r": -0.481
+  },
+  {
    "key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1796097600000--1",
    "rule_key": "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "1H Trend pullback (RSI)",
@@ -3805,19 +5437,39 @@
    "entry": 3634.86,
    "stop": 3693.84,
    "target": null,
-   "status": "open"
+   "status": "closed",
+   "exitTime": "2026-12-01T14:00:00.000Z",
+   "exit": 3639,
+   "why": "signal",
+   "r": -0.077
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1796151600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-12-01T19:00:00.000Z",
+   "firstSeen": "2026-12-01T23:43:44.069Z",
+   "entry": 3605.13,
+   "stop": 3646.04,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-12-01T21:00:00.000Z",
+   "exit": 3605.45,
+   "why": "signal",
+   "r": -0.018
   }
  ],
  "summary": {
-  "updated": "2026-12-01T05:02:48.405Z",
-  "signals": 238,
-  "open": 1,
-  "closed": 237,
-  "winRate": 0.6033755274261603,
-  "totalR": 85.761,
-  "returnPct": 23.73,
-  "maxDDPct": 3.43,
-  "perDay": 6.15
+  "updated": "2026-12-01T23:43:44.069Z",
+  "signals": 341,
+  "open": 0,
+  "closed": 341,
+  "winRate": 0.6334310850439883,
+  "totalR": 88.29,
+  "returnPct": 24.5,
+  "maxDDPct": 4.01,
+  "perDay": 8.68
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
@@ -3837,7 +5489,7 @@
     "eod": false
    },
    "since": "2026-10-08T05:10:08.222Z",
-   "active": true
+   "active": false
   },
   "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
    "tf": 30,
@@ -3856,7 +5508,7 @@
     "eod": false
    },
    "since": "2026-10-08T05:10:08.222Z",
-   "active": false
+   "active": true
   },
   "30-bbrev-eyJuIjoyMCwiYXRyIjozLCJt": {
    "tf": 30,
@@ -3936,7 +5588,7 @@
     "eod": true
    },
    "since": "2026-10-08T05:10:08.222Z",
-   "active": true
+   "active": false
   },
   "30-donchian-eyJuIjo1NSwibSI6MTAsImF0": {
    "tf": 30,
@@ -3987,7 +5639,7 @@
     "eod": false
    },
    "since": "2026-10-08T05:16:38.958Z",
-   "active": true
+   "active": false
   },
   "15-orb-eyJzdG9wIjoibWlkIiwidHAi": {
    "tf": 15,
@@ -4003,7 +5655,7 @@
     "eod": true
    },
    "since": "2026-10-08T05:16:38.958Z",
-   "active": true
+   "active": false
   },
   "15-pullback-eyJsZW4iOjIsImxvIjoxMCwi": {
    "tf": 15,
@@ -4022,7 +5674,7 @@
     "eod": true
    },
    "since": "2026-10-08T05:16:38.958Z",
-   "active": true
+   "active": false
   },
   "240-ema-eyJmYXN0IjoxMCwic2xvdyI6": {
    "tf": 240,
@@ -4038,19 +5690,14 @@
     "eod": true
    },
    "since": "2026-10-08T05:16:38.958Z",
-   "active": true
+   "active": false
   }
  },
  "rules": [
-  "1H Trend pullback (RSI)",
+  "30m Trend pullback (RSI)",
   "1H Donchian breakout",
   "15m Donchian breakout",
-  "4H Donchian breakout",
   "30m Donchian breakout",
-  "30m Asia range breakout",
-  "30m Trend pullback (RSI)",
-  "15m Asia range breakout",
-  "15m Trend pullback (RSI)",
-  "4H EMA crossover trend"
+  "30m Asia range breakout"
  ]
 }
