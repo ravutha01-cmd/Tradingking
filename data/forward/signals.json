@@ -5586,18 +5586,30 @@
    "exit": 3679.8,
    "why": "stop",
    "r": -1.006
+  },
+  {
+   "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1796412600000-1",
+   "rule_key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0",
+   "rule": "30m Donchian breakout",
+   "side": "BUY",
+   "entryTime": "2026-12-04T19:30:00.000Z",
+   "firstSeen": "2026-12-05T01:54:53.038Z",
+   "entry": 3761,
+   "stop": 3704.31,
+   "target": null,
+   "status": "open"
   }
  ],
  "summary": {
-  "updated": "2026-12-04T19:13:50.878Z",
-  "signals": 349,
-  "open": 0,
+  "updated": "2026-12-05T01:54:53.038Z",
+  "signals": 350,
+  "open": 1,
   "closed": 349,
   "winRate": 0.6246418338108882,
   "totalR": 84.355,
   "returnPct": 23.28,
   "maxDDPct": 4.01,
-  "perDay": 8.45
+  "perDay": 8.44
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
