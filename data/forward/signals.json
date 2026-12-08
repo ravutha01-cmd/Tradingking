@@ -5677,19 +5677,55 @@
    "entry": 3753.29,
    "stop": 3714.29,
    "target": null,
-   "status": "open"
+   "status": "closed",
+   "exitTime": "2026-12-08T06:00:00.000Z",
+   "exit": 3759.27,
+   "why": "signal",
+   "r": 0.143
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1796716800000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-12-08T08:00:00.000Z",
+   "firstSeen": "2026-12-08T17:06:05.658Z",
+   "entry": 3762.31,
+   "stop": 3725.84,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-12-08T09:30:00.000Z",
+   "exit": 3761.01,
+   "why": "signal",
+   "r": -0.047
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1796733000000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-12-08T12:30:00.000Z",
+   "firstSeen": "2026-12-08T17:06:05.658Z",
+   "entry": 3753.1,
+   "stop": 3721.52,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-12-08T14:00:00.000Z",
+   "exit": 3748.68,
+   "why": "signal",
+   "r": -0.153
   }
  ],
  "summary": {
-  "updated": "2026-12-08T05:23:22.414Z",
-  "signals": 355,
-  "open": 1,
-  "closed": 354,
-  "winRate": 0.6214689265536724,
-  "totalR": 83.731,
-  "returnPct": 23.09,
+  "updated": "2026-12-08T17:06:05.658Z",
+  "signals": 357,
+  "open": 0,
+  "closed": 357,
+  "winRate": 0.6190476190476191,
+  "totalR": 83.674,
+  "returnPct": 23.07,
   "maxDDPct": 4.01,
-  "perDay": 8.12
+  "perDay": 8.1
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
