@@ -5666,18 +5666,30 @@
    "exit": 3733.55,
    "why": "signal",
    "r": -0.332
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1796704200000-1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "BUY",
+   "entryTime": "2026-12-08T04:30:00.000Z",
+   "firstSeen": "2026-12-08T05:23:22.414Z",
+   "entry": 3753.29,
+   "stop": 3714.29,
+   "target": null,
+   "status": "open"
   }
  ],
  "summary": {
-  "updated": "2026-12-07T16:25:27.037Z",
-  "signals": 354,
-  "open": 0,
+  "updated": "2026-12-08T05:23:22.414Z",
+  "signals": 355,
+  "open": 1,
   "closed": 354,
   "winRate": 0.6214689265536724,
   "totalR": 83.731,
   "returnPct": 23.09,
   "maxDDPct": 4.01,
-  "perDay": 8.17
+  "perDay": 8.12
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
