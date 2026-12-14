@@ -5826,18 +5826,70 @@
    "exit": 3760.55,
    "why": "signal",
    "r": -0.559
+  },
+  {
+   "key": "30-orb-eyJzdG9wIjoibWlkIiwidHAi-1797235200000--1",
+   "rule_key": "30-orb-eyJzdG9wIjoibWlkIiwidHAi",
+   "rule": "30m Asia range breakout",
+   "side": "SELL",
+   "entryTime": "2026-12-14T08:00:00.000Z",
+   "firstSeen": "2026-12-14T13:54:37.200Z",
+   "entry": 3682.56,
+   "stop": 3703.02,
+   "target": 3602.03,
+   "status": "open"
+  },
+  {
+   "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1797236100000--1",
+   "rule_key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0",
+   "rule": "15m Donchian breakout",
+   "side": "SELL",
+   "entryTime": "2026-12-14T08:15:00.000Z",
+   "firstSeen": "2026-12-14T13:54:37.200Z",
+   "entry": 3676.08,
+   "stop": 3696.78,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-12-14T12:45:00.000Z",
+   "exit": 3696.78,
+   "why": "stop",
+   "r": -1.019
+  },
+  {
+   "key": "60-donchian-eyJuIjoyMCwibSI6MTAsImF0-1797246000000--1",
+   "rule_key": "60-donchian-eyJuIjoyMCwibSI6MTAsImF0",
+   "rule": "1H Donchian breakout",
+   "side": "SELL",
+   "entryTime": "2026-12-14T11:00:00.000Z",
+   "firstSeen": "2026-12-14T13:54:37.200Z",
+   "entry": 3662.6,
+   "stop": 3711.13,
+   "target": null,
+   "status": "open"
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1797249600000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-12-14T12:00:00.000Z",
+   "firstSeen": "2026-12-14T13:54:37.200Z",
+   "entry": 3672.57,
+   "stop": 3703.17,
+   "target": null,
+   "status": "open"
   }
  ],
  "summary": {
-  "updated": "2026-12-14T00:04:48.633Z",
-  "signals": 364,
-  "open": 0,
-  "closed": 364,
-  "winRate": 0.6153846153846154,
-  "totalR": 80.622,
-  "returnPct": 22.14,
+  "updated": "2026-12-14T13:54:37.200Z",
+  "signals": 368,
+  "open": 3,
+  "closed": 365,
+  "winRate": 0.6136986301369863,
+  "totalR": 79.603,
+  "returnPct": 21.83,
   "maxDDPct": 4.01,
-  "perDay": 7.61
+  "perDay": 7.62
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
