@@ -4564,6 +4564,22 @@
    "r": -1.017
   },
   {
+   "key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0-1795006800000--1",
+   "rule_key": "15-donchian-eyJuIjo1NSwibSI6MjAsImF0",
+   "rule": "15m Donchian breakout",
+   "side": "SELL",
+   "entryTime": "2026-11-18T13:00:00.000Z",
+   "firstSeen": "2026-12-19T04:56:29.082Z",
+   "entry": 3740.42,
+   "stop": 3763.87,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-18T13:00:00.000Z",
+   "exit": 3763.87,
+   "why": "stop",
+   "r": -1.017
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1795010400000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "30m Trend pullback (RSI)",
@@ -6257,13 +6273,13 @@
   }
  ],
  "summary": {
-  "updated": "2026-12-18T23:57:57.697Z",
-  "signals": 391,
+  "updated": "2026-12-19T04:56:29.082Z",
+  "signals": 392,
   "open": 1,
-  "closed": 390,
-  "winRate": 0.6128205128205129,
-  "totalR": 81.846,
-  "returnPct": 22.51,
+  "closed": 391,
+  "winRate": 0.6112531969309463,
+  "totalR": 80.829,
+  "returnPct": 22.2,
   "maxDDPct": 4.01,
   "perDay": 7.6
  },
