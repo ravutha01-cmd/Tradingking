@@ -6221,7 +6221,11 @@
    "entry": 3645.78,
    "stop": 3683.48,
    "target": null,
-   "status": "open"
+   "status": "closed",
+   "exitTime": "2026-12-21T00:00:00.000Z",
+   "exit": 3652.91,
+   "why": "signal",
+   "r": -0.2
   },
   {
    "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1797584400000--1",
@@ -6289,15 +6293,15 @@
   }
  ],
  "summary": {
-  "updated": "2026-12-20T23:57:51.704Z",
+  "updated": "2026-12-21T05:19:25.630Z",
   "signals": 393,
-  "open": 1,
-  "closed": 392,
-  "winRate": 0.6096938775510204,
-  "totalR": 80.765,
-  "returnPct": 22.18,
+  "open": 0,
+  "closed": 393,
+  "winRate": 0.6081424936386769,
+  "totalR": 80.565,
+  "returnPct": 22.11,
   "maxDDPct": 4.01,
-  "perDay": 7.44
+  "perDay": 7.41
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
