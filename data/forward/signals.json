@@ -3028,6 +3028,22 @@
    "r": -0.492
   },
   {
+   "key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0-1793383200000--1",
+   "rule_key": "30-donchian-eyJuIjo1NSwibSI6MTAsImF0",
+   "rule": "30m Donchian breakout",
+   "side": "SELL",
+   "entryTime": "2026-10-30T18:00:00.000Z",
+   "firstSeen": "2026-12-30T22:57:25.768Z",
+   "entry": 3900.56,
+   "stop": 3938.02,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-11-02T01:30:00.000Z",
+   "exit": 3920.54,
+   "why": "signal",
+   "r": -0.544
+  },
+  {
    "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1793390400000--1",
    "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
    "rule": "30m Trend pullback (RSI)",
@@ -7142,18 +7158,46 @@
    "stop": 3534.55,
    "target": null,
    "status": "open"
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1798657200000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-12-30T19:00:00.000Z",
+   "firstSeen": "2026-12-30T22:57:25.768Z",
+   "entry": 3514.82,
+   "stop": 3540.96,
+   "target": null,
+   "status": "closed",
+   "exitTime": "2026-12-30T20:00:00.000Z",
+   "exit": 3509.83,
+   "why": "signal",
+   "r": 0.176
+  },
+  {
+   "key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi-1798668000000--1",
+   "rule_key": "30-pullback-eyJsZW4iOjIsImxvIjoyNSwi",
+   "rule": "30m Trend pullback (RSI)",
+   "side": "SELL",
+   "entryTime": "2026-12-30T22:00:00.000Z",
+   "firstSeen": "2026-12-30T22:57:25.768Z",
+   "entry": 3516.44,
+   "stop": 3541.96,
+   "target": null,
+   "status": "open"
   }
  ],
  "summary": {
-  "updated": "2026-12-30T17:37:21.962Z",
-  "signals": 447,
-  "open": 3,
-  "closed": 444,
-  "winRate": 0.6013513513513513,
-  "totalR": 91.41,
-  "returnPct": 25.44,
+  "updated": "2026-12-30T22:57:25.768Z",
+  "signals": 450,
+  "open": 4,
+  "closed": 446,
+  "winRate": 0.600896860986547,
+  "totalR": 91.042,
+  "returnPct": 25.33,
   "maxDDPct": 4.01,
-  "perDay": 7.47
+  "perDay": 7.5
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
