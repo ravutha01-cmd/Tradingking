@@ -7237,7 +7237,7 @@
   }
  ],
  "summary": {
-  "updated": "2027-01-01T00:22:45.953Z",
+  "updated": "2027-01-01T07:32:48.381Z",
   "signals": 452,
   "open": 0,
   "closed": 452,
@@ -7245,7 +7245,7 @@
   "totalR": 87.848,
   "returnPct": 24.33,
   "maxDDPct": 4.01,
-  "perDay": 7.44
+  "perDay": 7.42
  },
  "registry": {
   "60-pullback-eyJsZW4iOjIsImxvIjoyNSwi": {
